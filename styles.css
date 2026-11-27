@@ -1037,7 +1037,7 @@ img {
 
 .profile {
   display: grid;
-  grid-template-columns: minmax(220px, 0.38fr) minmax(0, 1fr);
+  grid-template-columns: 9rem minmax(0, 1fr);
   gap: 2rem;
   align-items: start;
   padding: 1.5rem;
@@ -1048,7 +1048,10 @@ img {
 }
 
 .profile-photo {
+  width: 9rem;
   margin-bottom: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
 }
 
 .profile-body h3 {
@@ -1107,7 +1110,7 @@ img {
   }
 
   .profile-photo {
-    max-width: 18rem;
+    width: 7rem;
   }
 }
 
