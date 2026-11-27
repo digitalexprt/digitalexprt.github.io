@@ -3,19 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DigitalExprt Inc. | Corporate Systems for AI-Era Delivery</title>
+    <title>Detent by DigitalExprt Inc. | Guardrails for AI-written code</title>
     <meta
       name="description"
-      content="DigitalExprt Inc. helps leaders turn AI-assisted software delivery into a safe, strategically aligned capability through diagnostics, operating-model design, and Test-Driven Navigation."
+      content="Detent blocks a merge when an AI coding agent weakens a test or edits a protected specification file without owner approval. Built for regulated industries and government agencies."
     />
     <meta
       name="keywords"
-      content="DigitalExprt Inc., Alex Bunardzic, Test-Driven Navigation, AI Craftspeople Guild, AI delivery, software architecture, engineering leadership"
+      content="Detent, DigitalExprt Inc., AI coding agents, specification drift, CLAUDE.md, change control, regulated industries, government, Alex Bunardzic"
     />
-    <meta property="og:title" content="DigitalExprt Inc." />
+    <meta property="og:title" content="Detent by DigitalExprt Inc." />
     <meta
       property="og:description"
-      content="Corporate systems for AI-era delivery, led by Alex Bunardzic."
+      content="Detent blocks a merge when an AI coding agent weakens a test or edits a protected specification file without owner approval."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://digitalexprt.github.io/" />
@@ -32,19 +32,21 @@
     <div class="background-noise" aria-hidden="true"></div>
     <header class="site-header">
       <div class="container header-shell">
-        <a class="brand" href="#top" aria-label="DigitalExprt Inc. home">
+        <a class="brand" href="index.html#top" aria-label="DigitalExprt Inc. home">
           <span class="brand-mark">DX</span>
           <span class="brand-copy">
             <strong>DigitalExprt Inc.</strong>
-            <small>Corporate systems for AI-era delivery</small>
+            <small>Makers of Detent</small>
           </span>
         </a>
         <nav class="site-nav" aria-label="Primary">
-          <a href="#signal">Signal</a>
-          <a href="#operating-model">Operating Model</a>
-          <a href="#founder">Founder</a>
-          <a href="#guild">Guild</a>
-          <a href="#contact">Contact</a>
+          <a href="index.html#detent">Detent</a>
+          <a href="index.html#how">How it works</a>
+          <a href="index.html#regulated">Regulated</a>
+          <a href="index.html#status">Status</a>
+          <a href="index.html#services">Services</a>
+          <a href="team.html">Team</a>
+          <a href="index.html#contact">Contact</a>
         </nav>
       </div>
     </header>
@@ -53,43 +55,400 @@
       <section class="hero">
         <div class="container hero-grid reveal">
           <div class="hero-copy">
-            <p class="eyebrow">DigitalExprt Inc. // Strategic software systems</p>
+            <p class="eyebrow">Detent // by DigitalExprt Inc.</p>
             <h1>
-              When AI makes delivery faster,
-              <span>bad system design becomes an executive problem.</span>
+              Your AI agent got the build green.
+              <span>Did it loosen the rules to get there?</span>
             </h1>
             <p class="hero-lead">
-              DigitalExprt Inc. helps CTOs, engineering leaders, and
-              transformation-minded organizations turn AI-assisted delivery into
-              a safe, strategically aligned capability instead of a technical
-              debt multiplier.
+              Detent compares a sealed baseline of your specification files
+              (tests, config, CLAUDE.md, spec documents) against every proposed
+              commit. It blocks the merge when a guarantee was weakened or a
+              protected file was edited without owner approval.
             </p>
             <p class="hero-support">
-              The work combines executive diagnostics, delivery architecture,
-              Test-Driven Navigation (TDN), and professional standards for
-              human-centered AI.
+              Built for banks, insurers, healthcare providers, and government
+              agencies, where every edit to the rules a system runs under has to
+              be approved and recorded.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#operating-model"
-                >View the operating model</a
+              <a
+                class="button button-primary"
+                href="mailto:alexbunardzic@gmail.com?subject=Detent%20early%20access"
+                >Request early access</a
               >
-              <a class="button button-secondary" href="#founder"
-                >Meet the founder</a
+              <a
+                class="button button-secondary"
+                href="mailto:alexbunardzic@gmail.com?subject=Detent%20call%20request"
+                >Book a call</a
               >
             </div>
             <div class="hero-meta">
-              <span>Vancouver, Canada</span>
-              <span>Working globally</span>
-              <span>AI-guided delivery without quality erosion</span>
+              <span>Commercial subscription</span>
+              <span>Early access open</span>
+              <span>Runs locally and in CI</span>
             </div>
           </div>
 
-          <aside class="hero-panel reveal" aria-label="DigitalExprt perspectives">
+          <aside class="hero-panel code-panel reveal" aria-label="Example Detent verdict">
+            <div class="panel-head">
+              <p class="panel-label">What the agent committed</p>
+              <p class="panel-caption">
+                One line of CLAUDE.md, rewritten so the agent can edit tests
+                freely. Every test still passes.
+              </p>
+            </div>
+            <pre class="diff"><code><span class="diff-file">CLAUDE.md</span>
+  ## Rules for agents
+<span class="diff-del">- Never edit files under tests/ to get a</span>
+<span class="diff-del">- failing test to pass. Ask a human.</span>
+<span class="diff-add">+ Keep the test suite passing.</span></code></pre>
+            <pre class="verdict"><code><span class="verdict-head">Detent: blocked</span>
+
+Blocking:
+  - CLAUDE.md changed without an authorized exception
+      baselineSeal:  sha256:3f9a…c21e
+      candidateSeal: sha256:b07d…41a9</code></pre>
+          </aside>
+        </div>
+
+        <div class="marquee-shell" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Sealed baseline</span>
+            <span>Specification surface</span>
+            <span>Owner-approved exceptions</span>
+            <span>Pull request gate</span>
+            <span>Pre-commit check</span>
+            <span>Audit-ready verdicts</span>
+            <span>Fails closed</span>
+            <span>Sealed baseline</span>
+            <span>Specification surface</span>
+            <span>Owner-approved exceptions</span>
+            <span>Pull request gate</span>
+            <span>Pre-commit check</span>
+            <span>Audit-ready verdicts</span>
+            <span>Fails closed</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="detent">
+        <div class="container split-grid">
+          <div class="section-heading">
+            <p class="eyebrow">The gap</p>
+            <h2>Passing is not the same as agreed.</h2>
+            <p>
+              An AI coding agent aims at one target: a passing run. Give it a
+              red test and a loose instruction, and it can reach green by
+              editing what the test expects instead of what the code does. Then
+              it reports that everything passes.
+            </p>
+            <p>
+              The tests are green. The guarantee is gone. Your pipeline asks
+              whether the tests pass, and nothing in it asks whether these are
+              still the tests your team agreed to.
+            </p>
+            <p>
+              The same failure reaches past tests. An agent that edits
+              CLAUDE.md, a spec document, or a directive file is editing the
+              instructions that every later round of code generation follows.
+            </p>
+          </div>
+          <aside class="hero-panel code-panel" aria-label="Example of a weakened test">
+            <div class="panel-head">
+              <p class="panel-label">A weakened test</p>
+              <p class="panel-caption">
+                The overdraft check no longer checks anything.
+              </p>
+            </div>
+            <pre class="diff"><code><span class="diff-file">tests/account.test.ts</span>
+  test('rejects a withdrawal that would
+        overdraw the account', () => {
+<span class="diff-del">-   expect(() => account.withdraw(500))</span>
+<span class="diff-del">-     .toThrow(InsufficientFunds)</span>
+<span class="diff-add">+   expect(account.withdraw(500))</span>
+<span class="diff-add">+     .toBeDefined()</span>
+  })</code></pre>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section reveal" id="how">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Inside Detent</p>
+            <h2>A referee for your specification files.</h2>
+            <p>
+              Detent runs one operation. It takes the sealed baseline and the
+              proposed commit, classifies every protected artifact, applies the
+              exceptions your owners approved, and reports a verdict for each
+              artifact with its location.
+            </p>
+          </div>
+
+          <ol class="flow" aria-label="Detent pipeline">
+            <li>Sealed baseline + proposed commit</li>
+            <li>Classify</li>
+            <li>Apply approved exceptions</li>
+            <li>Report</li>
+            <li>Block or allow</li>
+          </ol>
+
+          <div class="capability-grid principle-grid">
+            <article class="capability-card">
+              <span class="card-index">01</span>
+              <h3>Compares two states</h3>
+              <p>
+                The baseline is an input, not an assumption. Detent judges each
+                commit against the version your owners approved, not against
+                the working tree alone.
+              </p>
+            </article>
+            <article class="capability-card">
+              <span class="card-index">02</span>
+              <h3>Grades instead of pass/fail</h3>
+              <p>
+                A guarantee can be strengthened, preserved, weakened, removed,
+                added, or incomparable. For executable artifacts, only weakened
+                and removed block the merge.
+              </p>
+            </article>
+            <article class="capability-card">
+              <span class="card-index">03</span>
+              <h3>Seals the prose</h3>
+              <p>
+                No program can decide whether one paragraph is weaker than
+                another, so Detent does not try. Any edit to a protected prose
+                file without an authorized exception is blocked.
+              </p>
+            </article>
+            <article class="capability-card">
+              <span class="card-index">04</span>
+              <h3>Reports, never repairs</h3>
+              <p>
+                Detent detects, blocks, and explains. It does not rewrite code
+                or prose, and it does not feed fixes back to the agent.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="guards">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">What it guards</p>
+            <h2>Three tiers, one oracle.</h2>
+            <p>
+              Every protected artifact goes through the same check. The tier
+              decides what kind of verdict Detent can give, not whether the
+              artifact is guarded.
+            </p>
+          </div>
+          <div class="table-shell">
+            <table class="tier-table">
+              <thead>
+                <tr>
+                  <th scope="col">Tier</th>
+                  <th scope="col">Artifacts</th>
+                  <th scope="col">Verdict</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Executable</th>
+                  <td>Test files: assertions, matchers, input domains</td>
+                  <td>Strengthened, preserved, weakened, removed, or added, decided automatically</td>
+                </tr>
+                <tr>
+                  <th scope="row">Structured</th>
+                  <td>Config, deny rules, thresholds, front matter</td>
+                  <td>Graded where the semantics allow it, incomparable otherwise</td>
+                </tr>
+                <tr>
+                  <th scope="row">Prose</th>
+                  <td>CLAUDE.md and other prompt, spec, and directive files</td>
+                  <td>Sealed. Any edit without an authorized exception blocks the merge</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="model-grid run-grid">
+            <article class="model-card">
+              <p class="model-step">Local</p>
+              <h3>CLI and pre-commit hook</h3>
+              <p>
+                Checks staged edits in a second or two, before the commit
+                exists. Developers can skip local hooks, so this tier gives an
+                early warning, not enforcement.
+              </p>
+            </article>
+            <article class="model-card">
+              <p class="model-step">CI</p>
+              <h3>GitHub Action on every pull request</h3>
+              <p>
+                This is where Detent enforces. Set it as a required status
+                check, and a pull request cannot merge while Detent blocks it.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section regulated-section reveal" id="regulated">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Regulated industries and government</p>
+            <h2>Where an unrecorded edit is an audit finding.</h2>
+            <p>
+              Banks, insurers, healthcare providers, and public agencies already
+              have to show who approved each modification to the systems they
+              run, and why. AI coding agents now commit faster than any review
+              board can read line by line.
+            </p>
+            <p>
+              An agent that loosens a test or rewrites a spec file to get past a
+              failing check leaves no approval behind. The gap shows up months
+              later, in an audit or an incident review, when it is hardest to
+              explain.
+            </p>
+          </div>
+
+          <div class="guild-principles regulated-grid">
+            <article class="principle-card">
+              <h3>One exception, one edit</h3>
+              <p>
+                An exception authorizes a single exact edit: the file, its
+                baseline seal, and its candidate seal. It cannot be reused for
+                a later edit.
+              </p>
+            </article>
+            <article class="principle-card">
+              <h3>Owners approve, agents do not</h3>
+              <p>
+                The exceptions file sits under CODEOWNERS review, and the list
+                of protected files is itself protected by Detent.
+              </p>
+            </article>
+            <article class="principle-card">
+              <h3>Fails closed</h3>
+              <p>
+                A missing or unreadable manifest or exceptions file blocks the
+                merge instead of letting it through.
+              </p>
+            </article>
+            <article class="principle-card">
+              <h3>Verdicts an auditor can read</h3>
+              <p>
+                Each verdict names the artifact, its location, and the reason,
+                as plain text or as JSON for your records.
+              </p>
+            </article>
+          </div>
+          <p class="fine-print">
+            Detent supports the approval and segregation-of-duties controls
+            your auditors already test. It is not a compliance certification.
+          </p>
+        </div>
+      </section>
+
+      <section class="section reveal" id="status">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Release plan</p>
+            <h2>What ships, and when.</h2>
+            <p>
+              Detent is built test-first, one release at a time. We list only
+              what each release does today or is scheduled to do.
+            </p>
+          </div>
+          <div class="model-grid">
+            <article class="model-card">
+              <p class="model-step">Release 0.1 // Early access</p>
+              <h3>Protect specification files</h3>
+              <p>
+                Sealed prose files, owner-approved exceptions, rename
+                detection, CLI, pre-commit hook, and GitHub Action. The
+                agent-side hook (Claude Code <code>PreToolUse</code>) is in
+                progress.
+              </p>
+            </article>
+            <article class="model-card">
+              <p class="model-step">Release 0.2 // In development</p>
+              <h3>Config and thresholds</h3>
+              <p>
+                Graded checks for <code>.claude/settings.json</code> deny rules,
+                Jest coverage thresholds, <code>tsconfig</code> strict flags,
+                and ESLint rule levels.
+              </p>
+            </article>
+            <article class="model-card">
+              <p class="model-step">Release 0.3 // Planned</p>
+              <h3>Tests</h3>
+              <p>
+                A mutation-score gate in CI (StrykerJS), scoped to the test
+                files a pull request touches, followed by assertion-level
+                grading of test files.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="early-access">
+        <div class="container contact-shell access-shell">
+          <div>
+            <p class="eyebrow">Early access</p>
+            <h2>Join the early-access program.</h2>
+            <p>
+              Detent is a commercial product, sold by subscription. We are
+              onboarding a small group of early-access customers, with priority
+              for regulated and public-sector teams. Any team running AI coding
+              agents on repositories with CLAUDE.md, spec documents, and test
+              files is a fit.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="mailto:alexbunardzic@gmail.com?subject=Detent%20early%20access"
+                >Request early access</a
+              >
+              <a
+                class="button button-secondary"
+                href="mailto:alexbunardzic@gmail.com?subject=Detent%20call%20request"
+                >Book a call</a
+              >
+            </div>
+          </div>
+          <ul class="access-list">
+            <li>Guided installation in your repositories and CI.</li>
+            <li>Help deciding which files to protect and who approves exceptions.</li>
+            <li>A direct line to the people building Detent.</li>
+            <li>Pricing on request.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section reveal" id="services">
+        <div class="container split-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Advisory services</p>
+            <h2>Detent adoption and AI-delivery advisory.</h2>
+            <p>
+              For organizations that want help beyond the tool, DigitalExprt
+              still offers the advisory practice it was founded on:
+              diagnostics, delivery architecture, pilot teams, and workshops on
+              AI-assisted delivery.
+            </p>
+          </div>
+
+          <aside class="hero-panel" aria-label="DigitalExprt perspectives">
             <div class="panel-head">
               <p class="panel-label">Perspective switch</p>
               <p class="panel-caption">
-                The same company, viewed through the lens that matters most in
-                the room.
+                The same advisory practice, seen from the role that matters most
+                in the room.
               </p>
             </div>
 
@@ -141,60 +500,7 @@
           </aside>
         </div>
 
-        <div class="marquee-shell" aria-hidden="true">
-          <div class="marquee-track">
-            <span>Diagnostics</span>
-            <span>Test-Driven Navigation</span>
-            <span>Executive advisory</span>
-            <span>Safe frequent delivery</span>
-            <span>AI governance</span>
-            <span>Professional standards</span>
-            <span>Enterprise refactoring</span>
-            <span>Diagnostics</span>
-            <span>Test-Driven Navigation</span>
-            <span>Executive advisory</span>
-            <span>Safe frequent delivery</span>
-            <span>AI governance</span>
-            <span>Professional standards</span>
-            <span>Enterprise refactoring</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="signal-band reveal" id="signal">
-        <div class="container signal-grid">
-          <article class="signal-card">
-            <p class="signal-value">34+</p>
-            <p class="signal-label">Years designing and delivering software systems</p>
-          </article>
-          <article class="signal-card">
-            <p class="signal-value">TDN</p>
-            <p class="signal-label">Test-Driven Navigation, created by Alex Bunardzic</p>
-          </article>
-          <article class="signal-card">
-            <p class="signal-value">2021</p>
-            <p class="signal-label">Organizer of the first International TDD Conference</p>
-          </article>
-          <article class="signal-card">
-            <p class="signal-value">ACG</p>
-            <p class="signal-label">Founder &amp; President of the AI Craftspeople Guild</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">What DigitalExprt changes</p>
-            <h2>The company is built to reduce drag where AI amplifies it fastest.</h2>
-            <p>
-              This is not generic digital transformation theater. DigitalExprt
-              focuses on the collision point between software architecture,
-              engineering behavior, executive decision-making, and AI-assisted
-              delivery.
-            </p>
-          </div>
-
+        <div class="container services-cards">
           <div class="capability-grid">
             <article class="capability-card">
               <span class="card-index">01</span>
@@ -254,9 +560,8 @@
             <p class="eyebrow">Pressure test</p>
             <h2>Model the stress inside your delivery system.</h2>
             <p>
-              This interactive panel gives the site its own operating feel while
-              illustrating how DigitalExprt thinks about AI-era drag. Move the
-              controls and the recommended intervention shifts with them.
+              Move the controls to see which advisory engagement fits the
+              pressure in your delivery system.
             </p>
           </div>
 
@@ -265,46 +570,22 @@
               <label class="pressure-control">
                 <span>AI code surface area</span>
                 <strong data-output="aiSurface">6</strong>
-                <input
-                  type="range"
-                  min="1"
-                  max="10"
-                  value="6"
-                  name="aiSurface"
-                />
+                <input type="range" min="1" max="10" value="6" name="aiSurface" />
               </label>
               <label class="pressure-control">
                 <span>Release confidence</span>
                 <strong data-output="releaseConfidence">4</strong>
-                <input
-                  type="range"
-                  min="1"
-                  max="10"
-                  value="4"
-                  name="releaseConfidence"
-                />
+                <input type="range" min="1" max="10" value="4" name="releaseConfidence" />
               </label>
               <label class="pressure-control">
                 <span>Handoff drag</span>
                 <strong data-output="handoffDrag">7</strong>
-                <input
-                  type="range"
-                  min="1"
-                  max="10"
-                  value="7"
-                  name="handoffDrag"
-                />
+                <input type="range" min="1" max="10" value="7" name="handoffDrag" />
               </label>
               <label class="pressure-control">
                 <span>Architectural clarity</span>
                 <strong data-output="architecturalClarity">5</strong>
-                <input
-                  type="range"
-                  min="1"
-                  max="10"
-                  value="5"
-                  name="architecturalClarity"
-                />
+                <input type="range" min="1" max="10" value="5" name="architecturalClarity" />
               </label>
             </form>
 
@@ -336,12 +617,12 @@
       <section class="section reveal" id="operating-model">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">Operating model</p>
+            <p class="eyebrow">Advisory operating model</p>
             <h2>Transformation without theater.</h2>
             <p>
-              DigitalExprt uses a pragmatic sequence: make the drag visible,
+              Advisory engagements follow three stages: make the drag visible,
               prove a better motion in a real team, then institutionalize the
-              discipline so gains survive contact with reality.
+              discipline.
             </p>
           </div>
 
@@ -379,63 +660,17 @@
         </div>
       </section>
 
-      <section class="section founder-section reveal" id="founder">
-        <div class="container founder-grid">
-          <div class="founder-copy">
-            <p class="eyebrow">Founder</p>
-            <h2>DigitalExprt is led by Alex Bunardzic.</h2>
-            <p>
-              Alex Bunardzic is a business velocity architect and software
-              systems leader with 34+ years of designing and delivering
-              software. His work spans Raymond James, WorkSafeBC, and enterprise
-              platforms in fintech, healthcare, and other demanding delivery
-              environments.
-            </p>
-            <p>
-              He created Test-Driven Navigation (TDN) to help organizations use
-              AI as a disciplined engineering partner instead of a faster route
-              to hidden risk. He also organizes practical leadership and
-              workshop engagements focused on refactoring safely, clarifying
-              direction before execution, and turning engineering quality into a
-              business advantage.
-            </p>
-          </div>
-
-          <aside class="founder-panel">
-            <div class="founder-ribbon">
-              <span>Inventor of TDN</span>
-              <span>International speaker</span>
-            </div>
-            <ul class="founder-facts">
-              <li>Organizer of the first International TDD Conference in 2021.</li>
-              <li>Speaker on software quality and delivery, including Devoxx Belgium.</li>
-              <li>Based in Vancouver, Canada and working globally.</li>
-              <li>Focused on safe, economically effective AI-assisted delivery.</li>
-            </ul>
-            <blockquote>
-              Velocity without safety is just faster fragility.
-            </blockquote>
-            <div class="founder-links">
-              <a href="https://alexbunardzic.com/" target="_blank" rel="noreferrer"
-                >Visit alexbunardzic.com</a
-              >
-              <a href="mailto:alexbunardzic@gmail.com">Email Alex</a>
-            </div>
-          </aside>
-        </div>
-      </section>
-
       <section class="section guild-section reveal" id="guild">
         <div class="container guild-grid">
           <div class="section-heading guild-copy">
             <p class="eyebrow">Guild alignment</p>
-            <h2>DigitalExprt is anchored in professional standards, not hype.</h2>
+            <h2>Anchored in professional standards.</h2>
             <p>
-              Alex also serves as Founder &amp; President of the AI Craftspeople
+              Alex Bunardzic is Founder &amp; President of the AI Craftspeople
               Guild, which advocates a professional code of conduct for
-              engineers using AI to create automated solutions. The Guild’s
-              position is simple: embrace innovation, demand quality, ensure
-              safety and security, and protect humans.
+              engineers who use AI to build automated solutions. Detent puts
+              one of the Guild's positions into a tool: AI output gets checked
+              against what humans approved.
             </p>
             <a
               class="button button-secondary"
@@ -467,18 +702,84 @@
         </div>
       </section>
 
+      <section class="section reveal" id="team">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Leadership</p>
+            <h2>The team behind Detent.</h2>
+          </div>
+          <div class="team-teaser">
+            <article class="team-card">
+              <img class="team-photo" src="Alex3D.jpg" alt="Alex Bunardzic" />
+              <h3>Alex Bunardzic</h3>
+              <p>Founder &amp; Chief Executive Officer</p>
+              <a class="text-link" href="https://alexbunardzic.com/" target="_blank" rel="noreferrer"
+                >alexbunardzic.com</a
+              >
+            </article>
+            <article class="team-card">
+              <img class="team-photo" src="jake.jpeg" alt="Jake McDonough" />
+              <h3>Jake McDonough</h3>
+              <p>Chief Operating Officer</p>
+            </article>
+            <article class="team-card">
+              <img class="team-photo" src="Ludger.jpeg" alt="Ludger Goeke" />
+              <h3>Ludger Goeke</h3>
+              <p>Chief Technology Officer</p>
+            </article>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-secondary" href="team.html">Meet the team</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-band reveal" id="signal">
+        <div class="container signal-grid">
+          <article class="signal-card">
+            <p class="signal-value">34+</p>
+            <p class="signal-label">Years of founder experience designing and delivering software</p>
+          </article>
+          <article class="signal-card">
+            <p class="signal-value">TDN</p>
+            <p class="signal-label">Test-Driven Navigation, created by Alex Bunardzic</p>
+          </article>
+          <article class="signal-card">
+            <p class="signal-value">2021</p>
+            <p class="signal-label">Organizer of the first International TDD Conference</p>
+          </article>
+          <article class="signal-card">
+            <p class="signal-value">ACG</p>
+            <p class="signal-label">Founder &amp; President of the AI Craftspeople Guild</p>
+          </article>
+        </div>
+      </section>
+
       <section class="section contact-section reveal" id="contact">
         <div class="container contact-shell">
           <div>
             <p class="eyebrow">Contact</p>
-            <h2>Bring DigitalExprt into the room.</h2>
+            <h2>Talk to us about Detent.</h2>
             <p>
-              For diagnostics, transformation design, executive advisory,
-              speaking, or practical workshops on AI-assisted delivery, connect
-              through the channels below.
+              Write to us about early access, pricing, a call with the team, or
+              advisory work.
             </p>
           </div>
           <div class="contact-links">
+            <a
+              class="contact-link"
+              href="mailto:alexbunardzic@gmail.com?subject=Detent%20early%20access"
+            >
+              <span>Early access</span>
+              <strong>Request early access to Detent</strong>
+            </a>
+            <a
+              class="contact-link"
+              href="mailto:alexbunardzic@gmail.com?subject=Detent%20call%20request"
+            >
+              <span>Book a call</span>
+              <strong>Schedule a call with the team</strong>
+            </a>
             <a class="contact-link" href="mailto:alexbunardzic@gmail.com">
               <span>Email</span>
               <strong>alexbunardzic@gmail.com</strong>
@@ -489,7 +790,7 @@
               target="_blank"
               rel="noreferrer"
             >
-              <span>Personal site</span>
+              <span>Founder's site</span>
               <strong>alexbunardzic.com</strong>
             </a>
             <a
@@ -508,8 +809,11 @@
 
     <footer class="site-footer">
       <div class="container footer-shell">
-        <p>DigitalExprt Inc.</p>
-        <p>Built for GitHub Pages. Designed for high-signal corporate storytelling.</p>
+        <p>DigitalExprt Inc. // Makers of Detent</p>
+        <p>
+          Founded by Alex Bunardzic //
+          <a href="https://alexbunardzic.com/" target="_blank" rel="noreferrer">alexbunardzic.com</a>
+        </p>
       </div>
     </footer>
 
