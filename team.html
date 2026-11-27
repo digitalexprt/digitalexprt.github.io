@@ -23,6 +23,38 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-26XD08MCM5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-26XD08MCM5");
+
+      // Report clicks on the early-access and book-a-call links as GA events.
+      document.addEventListener("click", (event) => {
+        const link = event.target.closest("a[href^='mailto:']");
+        if (!link) {
+          return;
+        }
+        const href = link.getAttribute("href");
+        const name = href.includes("subject=Detent%20early%20access")
+          ? "request_early_access"
+          : href.includes("subject=Detent%20call%20request")
+            ? "book_a_call"
+            : null;
+        if (!name) {
+          return;
+        }
+        const section = link.closest("section[id]");
+        gtag("event", name, {
+          page: location.pathname,
+          link_location: section ? section.id : "hero",
+        });
+      });
+    </script>
   </head>
   <body data-perspective="boardroom">
     <div class="background-noise" aria-hidden="true"></div>
@@ -177,7 +209,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" id="team-contact">
         <div class="container contact-shell access-shell">
           <div>
             <p class="eyebrow">Work with us</p>
