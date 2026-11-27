@@ -1016,6 +1016,101 @@ img {
   font-weight: 600;
 }
 
+/* Team page */
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.team-intro {
+  padding-bottom: 1rem;
+}
+
+.profiles {
+  padding-bottom: 2rem;
+}
+
+.profile-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.38fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.profile-photo {
+  margin-bottom: 0;
+}
+
+.profile-body h3 {
+  margin: 0;
+  font-family: "Teko", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.profile-body .eyebrow {
+  margin-bottom: 0.4rem;
+}
+
+.profile-body p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 1rem 0 0;
+}
+
+.tag-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+
+.tag-list li {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.profile-link {
+  margin-top: 1.5rem;
+}
+
+.access-shell > .hero-actions {
+  align-self: center;
+  margin-top: 0;
+}
+
+@media (max-width: 720px) {
+  .profile {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.1rem;
+  }
+
+  .profile-photo {
+    max-width: 18rem;
+  }
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(22px);
