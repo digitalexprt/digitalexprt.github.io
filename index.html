@@ -58,6 +58,42 @@
           link_location: section ? section.id : "hero",
         });
       });
+
+      // Report video plays. "play" and "ended" do not bubble, so listen in the
+      // capture phase. video_start is sent once per video per page load.
+      const startedVideos = new WeakSet();
+      function videoParams(video) {
+        return {
+          video_title: video.getAttribute("aria-label") || "video",
+          video_url: video.currentSrc,
+          video_duration: Math.round(video.duration) || 0,
+          video_current_time: Math.round(video.currentTime),
+          video_provider: "self-hosted",
+        };
+      }
+      document.addEventListener(
+        "play",
+        (event) => {
+          const video = event.target;
+          if (!(video instanceof HTMLVideoElement) || startedVideos.has(video)) {
+            return;
+          }
+          startedVideos.add(video);
+          gtag("event", "video_start", { ...videoParams(video), video_percent: 0 });
+        },
+        true,
+      );
+      document.addEventListener(
+        "ended",
+        (event) => {
+          const video = event.target;
+          if (!(video instanceof HTMLVideoElement)) {
+            return;
+          }
+          gtag("event", "video_complete", { ...videoParams(video), video_percent: 100 });
+        },
+        true,
+      );
     </script>
   </head>
   <body data-perspective="boardroom">
@@ -160,6 +196,45 @@ Blocking:
             <span>Pre-commit check</span>
             <span>Audit-ready verdicts</span>
             <span>Fails closed</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="reel">
+        <div class="container reel-grid">
+          <div class="reel-frame">
+            <video
+              class="reel-video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="detent-promo-poster.jpg"
+              aria-label="Detent promo reel"
+            >
+              <source src="detent-promo.mp4" type="video/mp4" />
+              Your browser cannot play this video.
+              <a href="detent-promo.mp4">Download the Detent promo reel</a>.
+            </video>
+          </div>
+          <div class="section-heading">
+            <p class="eyebrow">Promo reel</p>
+            <h2>Detent in 100 seconds.</h2>
+            <p>
+              What Detent catches, how the check runs on every pull request,
+              and how an owner approves an exception for one exact edit.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="mailto:alexbunardzic@gmail.com?subject=Detent%20early%20access"
+                >Request early access</a
+              >
+              <a
+                class="button button-secondary"
+                href="mailto:alexbunardzic@gmail.com?subject=Detent%20call%20request"
+                >Book a call</a
+              >
+            </div>
           </div>
         </div>
       </section>

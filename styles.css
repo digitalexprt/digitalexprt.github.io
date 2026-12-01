@@ -1016,6 +1016,42 @@ img {
   font-weight: 600;
 }
 
+/* Promo reel */
+
+.reel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.reel-frame {
+  padding: 0.6rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.reel-video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: calc(var(--radius) - 0.5rem);
+  background: #000;
+}
+
+@media (max-width: 720px) {
+  .reel-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .reel-frame {
+    width: min(100%, 320px);
+    margin: 0 auto;
+  }
+}
+
 /* Team page */
 
 .site-nav a[aria-current="page"] {

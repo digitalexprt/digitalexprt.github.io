@@ -54,6 +54,42 @@
           link_location: section ? section.id : "hero",
         });
       });
+
+      // Report video plays. "play" and "ended" do not bubble, so listen in the
+      // capture phase. video_start is sent once per video per page load.
+      const startedVideos = new WeakSet();
+      function videoParams(video) {
+        return {
+          video_title: video.getAttribute("aria-label") || "video",
+          video_url: video.currentSrc,
+          video_duration: Math.round(video.duration) || 0,
+          video_current_time: Math.round(video.currentTime),
+          video_provider: "self-hosted",
+        };
+      }
+      document.addEventListener(
+        "play",
+        (event) => {
+          const video = event.target;
+          if (!(video instanceof HTMLVideoElement) || startedVideos.has(video)) {
+            return;
+          }
+          startedVideos.add(video);
+          gtag("event", "video_start", { ...videoParams(video), video_percent: 0 });
+        },
+        true,
+      );
+      document.addEventListener(
+        "ended",
+        (event) => {
+          const video = event.target;
+          if (!(video instanceof HTMLVideoElement)) {
+            return;
+          }
+          gtag("event", "video_complete", { ...videoParams(video), video_percent: 100 });
+        },
+        true,
+      );
     </script>
   </head>
   <body data-perspective="boardroom">
