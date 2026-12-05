@@ -384,10 +384,11 @@ Blocking:
           <div class="model-grid run-grid">
             <article class="model-card">
               <p class="model-step">Local</p>
-              <h3>CLI and pre-commit hook</h3>
+              <h3>CLI, pre-commit hook, and Claude Code hook</h3>
               <p>
                 Checks staged edits in a second or two, before the commit
-                exists. Developers can skip local hooks, so this tier gives an
+                exists, and stops Claude Code before it writes to a protected
+                file. Developers can skip local hooks, so this tier gives an
                 early warning, not enforcement.
               </p>
             </article>
@@ -472,13 +473,13 @@ Blocking:
           </div>
           <div class="model-grid">
             <article class="model-card">
-              <p class="model-step">Release 0.1 // Early access</p>
+              <p class="model-step">Release 0.1 // Released</p>
               <h3>Protect specification files</h3>
               <p>
                 Sealed prose files, owner-approved exceptions, rename
-                detection, CLI, pre-commit hook, and GitHub Action. The
-                agent-side hook (Claude Code <code>PreToolUse</code>) is in
-                progress.
+                detection, CLI, pre-commit hook, and GitHub Action. Release
+                0.1.2 adds a Claude Code <code>PreToolUse</code> hook that
+                stops the agent before it writes to a protected file.
               </p>
             </article>
             <article class="model-card">
