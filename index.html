@@ -112,7 +112,7 @@
           <a href="index.html#how">How it works</a>
           <a href="index.html#regulated">Regulated</a>
           <a href="index.html#status">Status</a>
-          <a href="index.html#services">Services</a>
+          <a href="advisory.html">Advisory</a>
           <a href="team.html">Team</a>
           <a href="index.html#contact">Contact</a>
         </nav>
@@ -152,7 +152,7 @@
               >
             </div>
             <div class="hero-meta">
-              <span>Commercial subscription</span>
+              <span>Free to use · paid pilots</span>
               <span>Early access open</span>
               <span>Runs locally and in CI</span>
             </div>
@@ -523,11 +523,14 @@ Blocking:
             <p class="eyebrow">Early access</p>
             <h2>Join the early-access program.</h2>
             <p>
-              AIDetent is a commercial product, sold by subscription. We are
-              onboarding a small group of early-access customers, with priority
-              for regulated and public-sector teams. Any team running AI coding
-              agents on repositories with CLAUDE.md, spec documents, and test
-              files is a fit.
+              AIDetent is free to use on your own repositories. The
+              subscription is for teams that want it in production with help:
+              a guided 30-day pilot on one or two repositories (choosing the
+              files to protect, setting up the workflow, <code>CODEOWNERS</code>
+              and the exception process, and a written review of every blocked
+              and approved change at day 30), and, as it is built, a governance
+              record of who approved each change to a protected file, and when.
+              Priority goes to regulated and public-sector teams.
             </p>
             <div class="hero-actions">
               <a
@@ -548,236 +551,6 @@ Blocking:
             <li>A direct line to the people building AIDetent.</li>
             <li>Pricing on request.</li>
           </ul>
-        </div>
-      </section>
-
-      <section class="section reveal" id="services">
-        <div class="container split-grid">
-          <div class="section-heading">
-            <p class="eyebrow">Advisory services</p>
-            <h2>AIDetent adoption and AI-delivery advisory.</h2>
-            <p>
-              For organizations that want help beyond the tool, DigitalExprt
-              still offers the advisory practice it was founded on:
-              diagnostics, delivery architecture, pilot teams, and workshops on
-              AI-assisted delivery.
-            </p>
-          </div>
-
-          <aside class="hero-panel" aria-label="DigitalExprt perspectives">
-            <div class="panel-head">
-              <p class="panel-label">Perspective switch</p>
-              <p class="panel-caption">
-                The same advisory practice, seen from the role that matters most
-                in the room.
-              </p>
-            </div>
-
-            <div class="perspective-switch" role="tablist" aria-label="Perspective switcher">
-              <button
-                class="perspective-tab is-active"
-                type="button"
-                data-mode="boardroom"
-                role="tab"
-                aria-selected="true"
-              >
-                Boardroom
-              </button>
-              <button
-                class="perspective-tab"
-                type="button"
-                data-mode="delivery"
-                role="tab"
-                aria-selected="false"
-              >
-                Delivery
-              </button>
-              <button
-                class="perspective-tab"
-                type="button"
-                data-mode="guild"
-                role="tab"
-                aria-selected="false"
-              >
-                Guild
-              </button>
-            </div>
-
-            <div class="perspective-card" id="perspective-card">
-              <p class="perspective-kicker" id="perspective-kicker">
-                Boardroom lens
-              </p>
-              <h2 id="perspective-title">Strategic optionality lives or dies in delivery.</h2>
-              <p id="perspective-copy">
-                DigitalExprt makes release friction, AI risk, and architectural
-                drag visible in business terms leadership can actually act on.
-              </p>
-              <ul class="perspective-points" id="perspective-points">
-                <li>Expose where maintenance cost is stealing investment capacity.</li>
-                <li>Make AI adoption legible to governance and risk owners.</li>
-                <li>Convert delivery chaos into clear operating priorities.</li>
-              </ul>
-            </div>
-          </aside>
-        </div>
-
-        <div class="container services-cards">
-          <div class="capability-grid">
-            <article class="capability-card">
-              <span class="card-index">01</span>
-              <h3>Executive diagnostics</h3>
-              <p>
-                Surface the hidden risks, false assumptions, and delivery
-                bottlenecks that AI is already accelerating inside the business.
-              </p>
-            </article>
-            <article class="capability-card">
-              <span class="card-index">02</span>
-              <h3>Delivery architecture</h3>
-              <p>
-                Reconnect engineering choices to business outcomes so the system
-                can change safely without constant crisis management.
-              </p>
-            </article>
-            <article class="capability-card">
-              <span class="card-index">03</span>
-              <h3>Pilot team accelerators</h3>
-              <p>
-                Prove the new operating model on a high-leverage team before
-                scaling it across the wider organization.
-              </p>
-            </article>
-            <article class="capability-card">
-              <span class="card-index">04</span>
-              <h3>Fractional leadership</h3>
-              <p>
-                Give CTOs and VPs of Engineering a pragmatic sparring partner for
-                navigating architecture, delivery risk, and AI adoption.
-              </p>
-            </article>
-            <article class="capability-card">
-              <span class="card-index">05</span>
-              <h3>Workshops and keynotes</h3>
-              <p>
-                Bring practical refactoring, TDD, and AI-quality thinking into
-                the room without hype or empty futurism.
-              </p>
-            </article>
-            <article class="capability-card">
-              <span class="card-index">06</span>
-              <h3>Governance by design</h3>
-              <p>
-                Install quality, safety, security, and accountability into the
-                way work moves, not just into the policy deck.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-pressure reveal">
-        <div class="container pressure-grid">
-          <div class="section-heading">
-            <p class="eyebrow">Pressure test</p>
-            <h2>Model the stress inside your delivery system.</h2>
-            <p>
-              Move the controls to see which advisory engagement fits the
-              pressure in your delivery system.
-            </p>
-          </div>
-
-          <div class="pressure-layout">
-            <form class="pressure-controls" id="pressure-controls">
-              <label class="pressure-control">
-                <span>AI code surface area</span>
-                <strong data-output="aiSurface">6</strong>
-                <input type="range" min="1" max="10" value="6" name="aiSurface" />
-              </label>
-              <label class="pressure-control">
-                <span>Release confidence</span>
-                <strong data-output="releaseConfidence">4</strong>
-                <input type="range" min="1" max="10" value="4" name="releaseConfidence" />
-              </label>
-              <label class="pressure-control">
-                <span>Handoff drag</span>
-                <strong data-output="handoffDrag">7</strong>
-                <input type="range" min="1" max="10" value="7" name="handoffDrag" />
-              </label>
-              <label class="pressure-control">
-                <span>Architectural clarity</span>
-                <strong data-output="architecturalClarity">5</strong>
-                <input type="range" min="1" max="10" value="5" name="architecturalClarity" />
-              </label>
-            </form>
-
-            <aside class="pressure-report">
-              <div class="score-dial" id="score-dial">
-                <div>
-                  <span class="score-label">Friction score</span>
-                  <strong id="pressure-score">58</strong>
-                </div>
-              </div>
-              <div class="report-copy">
-                <p class="report-kicker" id="pressure-tier">Pilot team intervention</p>
-                <h3 id="pressure-title">You need proof in motion, not another slide deck.</h3>
-                <p id="pressure-copy">
-                  Delivery risk is systemic enough to warrant hands-on work, but
-                  still narrow enough to prove change through a lighthouse team.
-                </p>
-                <ul class="report-points" id="pressure-points">
-                  <li>Primary tension: AI speed is outrunning release confidence.</li>
-                  <li>Best move: establish a guided pilot with tighter feedback loops.</li>
-                  <li>Leadership signal: progress is real only if blast radius shrinks.</li>
-                </ul>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
-
-      <section class="section reveal" id="operating-model">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">Advisory operating model</p>
-            <h2>Transformation without theater.</h2>
-            <p>
-              Advisory engagements follow three stages: make the drag visible,
-              prove a better motion in a real team, then institutionalize the
-              discipline.
-            </p>
-          </div>
-
-          <div class="model-grid">
-            <article class="model-card">
-              <p class="model-step">01</p>
-              <h3>Diagnose the drag</h3>
-              <p>
-                Map the pressure points across architecture, team behavior,
-                product flow, and AI usage so leadership can see the real shape
-                of the problem.
-              </p>
-              <p class="model-outcome">Outcome: boardroom-visible risk and direction.</p>
-            </article>
-            <article class="model-card">
-              <p class="model-step">02</p>
-              <h3>Prove the motion</h3>
-              <p>
-                Apply TDN, test-first thinking, and focused coaching inside a
-                pilot team to create a credible, repeatable success pattern.
-              </p>
-              <p class="model-outcome">Outcome: a lighthouse result with lower blast radius.</p>
-            </article>
-            <article class="model-card">
-              <p class="model-step">03</p>
-              <h3>Institutionalize the discipline</h3>
-              <p>
-                Embed governance, leadership habits, and engineering standards
-                so AI adoption improves the system rather than accelerating its
-                decay.
-              </p>
-              <p class="model-outcome">Outcome: durable velocity instead of temporary heroics.</p>
-            </article>
-          </div>
         </div>
       </section>
 
@@ -907,6 +680,10 @@ Blocking:
             <p>
               Write to us about early access, pricing, a call with the team, or
               advisory work.
+            </p>
+            <p>
+              DigitalExprt also offers
+              <a href="advisory.html">AI-delivery advisory</a>.
             </p>
           </div>
           <div class="contact-links">
