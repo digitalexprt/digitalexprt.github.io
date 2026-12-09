@@ -66,7 +66,7 @@ const perspectivePoints = document.getElementById("perspective-points");
 
 function renderPerspective(mode) {
   const content = perspectiveData[mode];
-  if (!content) {
+  if (!content || !perspectiveKicker) {
     return;
   }
 
@@ -171,7 +171,9 @@ function updatePressureReport() {
   });
 }
 
-pressureControls.addEventListener("input", updatePressureReport);
+if (pressureControls) {
+  pressureControls.addEventListener("input", updatePressureReport);
+}
 
 const revealNodes = document.querySelectorAll(".reveal");
 
