@@ -1052,6 +1052,26 @@ img {
   }
 }
 
+/* Full demo */
+
+.demo-frame {
+  margin-top: 2rem;
+  padding: 0.6rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.demo-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: calc(var(--radius) - 0.5rem);
+  background: #000;
+}
+
 /* Team page */
 
 .site-nav a[aria-current="page"] {
